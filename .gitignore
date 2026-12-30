@@ -1,1 +1,11 @@
 /target
+
+# Local research
+/docs/research/
+/research/
+
+# Local configuration
+.env
+.env.*
+!.env.example
+.DS_Store
